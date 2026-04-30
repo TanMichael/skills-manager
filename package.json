@@ -2,6 +2,7 @@
   "name": "skills-manager",
   "version": "1.0.0",
   "description": "Cross-platform AI agent skill management tool",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "mgr-skills": "./bin/mgr-skills.js",
