@@ -1,0 +1,3 @@
+display_name: Skill Replacement Advisor
+short_description: Analyze installed skills and plan safe replacements
+default_prompt: Review my installed skills, point out overlap or stale entries, and give me a dry-run replacement plan with reasons.

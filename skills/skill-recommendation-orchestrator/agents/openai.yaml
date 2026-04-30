@@ -1,0 +1,3 @@
+display_name: Skill Recommendation Orchestrator
+short_description: Recommend and orchestrate skill changes with mgr-skills
+default_prompt: Recommend a few strong skills for my current setup, compare them with what I already have installed, and give me a dry-run replacement plan.

@@ -1,0 +1,3 @@
+display_name: Skill Catalog Researcher
+short_description: Research strong external skill candidates and sources
+default_prompt: Find a few high-signal skills for Codex or Claude Code, organize the candidate sources, and explain which ones look most promising.

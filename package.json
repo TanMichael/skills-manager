@@ -1,0 +1,31 @@
+{
+  "name": "skills-manager",
+  "version": "1.0.0",
+  "description": "Cross-platform AI agent skill management tool",
+  "type": "module",
+  "bin": {
+    "mgr-skills": "./bin/mgr-skills.js",
+    "skl-mgr": "./bin/skl-mgr.js"
+  },
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "@inquirer/prompts": "^7.0.0",
+    "gray-matter": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "execa": "^9.5.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^20.17.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
